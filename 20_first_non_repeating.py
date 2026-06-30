@@ -1,0 +1,6 @@
+# First Non-Repeating Character
+s = "swiss"
+for char in s:
+    if s.count(char) == 1:
+        print(char)
+        break
